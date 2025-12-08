@@ -1,5 +1,11 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
+# 2025-12-09
+* Default data outputFormat
+  - https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249
+* Parquet serializer bug
+  - https://data.ssb.no/api/pxwebapi/v2/tables/14216/data/?valuecodes[TettSted]=0801&valuecodes[ContentsCode]=Areal,Bosatte&valuecodes[Tid]=2025,2024&outputFormat=parquet
+
 # 2025-12-02
 * Gemensamt default format för data (Slack)
   - Vi ändrar bara default formatet till JSON-STAT2
