@@ -5,6 +5,9 @@
   - https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249
 * Parquet serializer bug
   - https://data.ssb.no/api/pxwebapi/v2/tables/14216/data/?valuecodes[TettSted]=0801&valuecodes[ContentsCode]=Areal,Bosatte&valuecodes[Tid]=2025,2024&outputFormat=parquet
+* Alternative texts on for *content values* suggested new keyword that should be multilinguage `ALERNATIVE-CONTENT-TEXT`  
+  **Note!** It should not be in the PX file spec.
+* Linking from PxWeb 2 to <https://statistics-norway.atlassian.net/browse/PXWEB2-961>
 
 # 2025-12-02
 * Gemensamt default format för data (Slack)
