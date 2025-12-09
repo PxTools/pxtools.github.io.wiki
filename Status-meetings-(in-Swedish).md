@@ -7,6 +7,7 @@
   - https://data.ssb.no/api/pxwebapi/v2/tables/14216/data/?valuecodes[TettSted]=0801&valuecodes[ContentsCode]=Areal,Bosatte&valuecodes[Tid]=2025,2024&outputFormat=parquet
 * Alternative texts on for *content values* suggested new keyword that should be multilinguage `ALERNATIVE-CONTENT-TEXT`  
   **Note!** It should not be in the PX file spec.
+* Row breaks in PCAxis.Core <https://github.com/PxTools/PCAxis.Core/blob/ee6701d857b590f2a91ad11075e86bd52ad9950f/PCAxis.Core/Builders/PXModelBuilderAdapter.vb#L561>
 * Linking from PxWeb 2 to <https://statistics-norway.atlassian.net/browse/PXWEB2-961>
 
 # 2025-12-02
