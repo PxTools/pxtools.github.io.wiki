@@ -2,6 +2,7 @@
 
 # 2025-12-16
 * List new keys in translation files on releases.
+* How Should missing languages be handled in PxWeb 2
 
 # 2025-12-09
 * Default data outputFormat <https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249>
