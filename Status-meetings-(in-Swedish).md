@@ -14,6 +14,7 @@
 * Alternative texts on for *content values* suggested new keyword that should be multilinguage `ALERNATIVE-CONTENT-TEXT`  
   **Note!** It should not be in the PX file spec.
   - We landed to prefix it with `CNMM` so the keyword will become `CNMM-ALTERNATIVE-CONTENTS-TEXT`
+    - <https://github.com/PxTools/PCAxis.Core/pull/101>
 * Row breaks in PCAxis.Core <https://github.com/PxTools/PCAxis.Core/blob/ee6701d857b590f2a91ad11075e86bd52ad9950f/PCAxis.Core/Builders/PXModelBuilderAdapter.vb#L561>
   - Only the markdown links with square brackets currently work if there are anchor tags in the links since there is already some type of escaping for that. We could possibly also add handling for the other type of markdown links.  
 * Linking from PxWeb 2 to <https://statistics-norway.atlassian.net/browse/PXWEB2-961>
