@@ -6,17 +6,17 @@
 
 # 2025-12-09
 * Default data outputFormat <https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249>
-  - We go with the idea to just updated the deafult value to `json-stat2`
+  - We go with the idea to just updated the deafult value to `json-stat2` <https://github.com/PxTools/PxWebApi/pull/501>
 * Parquet serializer bug <https://data.ssb.no/api/pxwebapi/v2/tables/14216/data/?valuecodes[TettSted]=0801&valuecodes[ContentsCode]=Areal,Bosatte&valuecodes[Tid]=2025,2024&outputFormat=parquet>
-  - There is a serious bug in the parquet serializer. We should all disable it in the API.
+  - There is a serious bug in the parquet serializer. We should all disable it in the API. <https://github.com/PxTools/PxWebApi/pull/501>
 * Alternative texts on for *content values* suggested new keyword that should be multilinguage `ALERNATIVE-CONTENT-TEXT`  
   **Note!** It should not be in the PX file spec.
   - We landed to prefix it with `CNMM` so the keyword will become `CNMM-ALTERNATIVE-CONTENTS-TEXT`
 * Row breaks in PCAxis.Core <https://github.com/PxTools/PCAxis.Core/blob/ee6701d857b590f2a91ad11075e86bd52ad9950f/PCAxis.Core/Builders/PXModelBuilderAdapter.vb#L561>
-  - Only the markdown links with square brackets currently work if there are anchor tags in the links sice there is already some type of escaping for that. We could possibly also add handling for the other type of markdown links.  
+  - Only the markdown links with square brackets currently work if there are anchor tags in the links since there is already some type of escaping for that. We could possibly also add handling for the other type of markdown links.  
 * Linking from PxWeb 2 to <https://statistics-norway.atlassian.net/browse/PXWEB2-961>
   - We decided that we should add the possibility to have table-id in the goto-links in PxWeb the table-id seams already be in the search index so a look there could be used to resolve possible manitables.
-  - Petros will add an issue for the on the PxWeb repo.
+  - Petros will add an issue for the on the PxWeb repo. <https://github.com/statisticssweden/PxWeb/issues/778>
 * Special characters in search - / etc <https://statistics-norway.atlassian.net/browse/PXWEB2-960>
   - A quick fix should be discussed in the next UX meeting if there should be a text that inform the user that he/she might have to have there search terms within quotation marks or it PxWeb 2 should add the if it find token that contains - and /
   - A issue for a more sustainable solution will also be prepared.
