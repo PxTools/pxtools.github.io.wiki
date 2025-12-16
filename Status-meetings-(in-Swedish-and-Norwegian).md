@@ -3,6 +3,8 @@
 # 2025-12-16
 * List new keys in translation files on releases.
 * How Should missing languages be handled in PxWeb 2
+* Status on dynamic titles <https://statistics-norway.atlassian.net/browse/PXWEB2-908>
+* Bulk download <https://statistics-norway.atlassian.net/browse/PXWEB2-238>
 
 # 2025-12-09
 * Default data outputFormat <https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249>
