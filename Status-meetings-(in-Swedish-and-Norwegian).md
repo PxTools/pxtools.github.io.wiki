@@ -1,10 +1,26 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # 2025-12-16
+* Updating of the spec in the API and release plans to test.
+  - We plan to updated the API tomorrow at 9:30.
+  - We do a code review of Ovind PR that fixes this in PxWeb2
 * List new keys in translation files on releases.
-* How Should missing languages be handled in PxWeb 2
+  - även för konfig och för API:et börjar manuellt och försöker automartisera sedan.
+* How should missing languages be handled in PxWeb 2
+  - Visa bara tabeller om de är översatta.
+  - Samma i API:et
 * Status on dynamic titles <https://statistics-norway.atlassian.net/browse/PXWEB2-908>
 * Bulk download <https://statistics-norway.atlassian.net/browse/PXWEB2-238>
+ - workshop i mars
+* The Parquet bug
+  - Buggen är under kontroll
+  - TIMEVAL blir fel sortering 
+  - Testa med PxEdit
+  - Sortering på tid.
+* Next meeting
+  - 9 Januari 9:30
+* Issues
+  - 
 
 # 2025-12-09
 * Default data outputFormat <https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249>
