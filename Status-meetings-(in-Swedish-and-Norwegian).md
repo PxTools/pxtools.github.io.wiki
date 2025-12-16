@@ -1,26 +1,35 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
+# 2026-01-08
+
+* Issues on GitHub
+
 # 2025-12-16
 * Updating of the spec in the API and release plans to test.
   - We plan to updated the API tomorrow at 9:30.
-  - We do a code review of Ovind PR that fixes this in PxWeb2
+  - We do a code review of Oyvind PR that fixes this in PxWeb 2.
 * List new keys in translation files on releases.
-  - även för konfig och för API:et börjar manuellt och försöker automartisera sedan.
+  - We should list new language key and config option in the release notes both for PxWeb 2 and the API.
 * How should missing languages be handled in PxWeb 2
-  - Visa bara tabeller om de är översatta.
-  - Samma i API:et
+  - See <https://statistics-norway.atlassian.net/browse/PXWEB2-393> in essence 
+    - Tables should only be visible if translated to that specific language.
+    - You should only be able to switch to a language if the table is translated to that language.
+  - The same should apply to the API. We will remove the `languageDependent` option in the Menu generation. <https://statistics-norway.atlassian.net/browse/PXWEB2-970>
 * Status on dynamic titles <https://statistics-norway.atlassian.net/browse/PXWEB2-908>
+  - PXWEB2-908 is included in the sprint.
+  - We should do subtask to be able to follow the progress.
 * Bulk download <https://statistics-norway.atlassian.net/browse/PXWEB2-238>
- - workshop i mars
+ - We have to schedule a workshop in March to discuss how the bulk download should work and which formats should be generated.
 * The Parquet bug
-  - Buggen är under kontroll
-  - TIMEVAL blir fel sortering 
-  - Testa med PxEdit
-  - Sortering på tid.
+  - The bug is under control
+  - The cause was that the `TIMEVAL` is not following the same sort order as the values for the time value. In the API the values are returned in the same order as the are requested.
+  - We should check if the files are valid in `PxEdit`
+    - Johannes tested it and it looks like `PxEdit` accept the files.
+  - We have to consider if we have to do something about the sort order for the time variable in the API.
 * Next meeting
-  - 9 Januari 9:30
+  - Next meeting will be after the holidays, 8 January at 9:30
 * Issues
-  - 
+  - We will go trough the list of issues on GitHub next meeting. 
 
 # 2025-12-09
 * Default data outputFormat <https://pxtools.slack.com/archives/C0635GQ21PH/p1762766079955249>
