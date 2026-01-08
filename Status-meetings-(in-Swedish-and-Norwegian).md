@@ -1,8 +1,35 @@
+
+
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
+
+# 2026-01-13
+
+* Bug in Norwegian and Oracle
+* Maintenance status in the API
+* Sort order in table response (see previous meeting)
+* Refering to the api as `PxWebApi v2` (see previous meeting)
+* Issue in Parquet 511 (see previous meeting)
+* Version number in PxWeb
+* Issues on GitHub
 
 # 2026-01-08
 
-* Issues on GitHub
+* Metadata links in PxWeb and in the API.
+  - SCB will have to add the product code in to there metadata database
+  - Johannes will check and see the status for the work and return with whats left to do. See <https://github.com/PxTools/PxApiSpecs/pull/136> and <https://github.com/PxTools/PCAxis.Serializers/tree/main/PCAxis.Serializers/Util/Metaid#readme>
+* Virtulized table view. Jira 933 <https://statistics-norway.atlassian.net/browse/PXWEB2-933>
+  - SSB will lower the threshold for the table before there launch.
+  - Prioritize the work with Virtuooso to see if that could be a way forward.
+  - If it not we should consider to clip the tabel at a certain size and have the option to expand it.
+* Sort order on every level.
+  - Oyvind will check if it is Norwegian text in the English response. 
+* Issues on GitHub on Parquet <https://github.com/PxTools/PxWebApi/issues/511>
+  - Homework for everyone to read it to the next meeting.
+  - Rune will post it in the google group for more input.
+* Naming in the API.
+  - Suggestion to the new API as `PxWebApi v2`. Everybody should think of it and discus it on Slack.
+* Bug in language
+  There is a bug in the API when having multilingual PX files see <https://github.com/PxTools/PxWebApi/issues/516>
 
 # 2025-12-16
 * Updating of the spec in the API and release plans to test.
