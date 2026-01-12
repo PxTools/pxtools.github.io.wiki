@@ -10,6 +10,7 @@
 * Refering to the api as `PxWebApi v2` (see previous meeting)
 * Issue in Parquet 511 (see previous meeting)
 * Version number in PxWeb
+* Encourage people to move there PX related work to pxtools or not?
 * Issues on GitHub
 
 # 2026-01-08
