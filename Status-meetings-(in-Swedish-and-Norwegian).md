@@ -1,17 +1,30 @@
 
 
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
+# 2026-01-20
+
+* Version number in PxWeb
+* Maintenance status in the API
+* Follow up: Issue in Parquet 511 (see previous meeting)
+* Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+* Issues on GitHub
+
 
 # 2026-01-13
 
-* Bug in Norwegian and Oracle
-* Maintenance status in the API
+* Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+  - Petros will look at the suggestion on where to implement the fix until next meeting.
 * Sort order in table response (see previous meeting)
+  - The API worked as expected the problem was in the metadata in the Statbank.
 * Refering to the api as `PxWebApi v2` (see previous meeting)
-* Issue in Parquet 511 (see previous meeting)
-* Version number in PxWeb
+  - We decided to refer to the new API as PxWebApi v2.
 * Encourage people to move there PX related work to pxtools or not?
-* Issues on GitHub
+  - We decided to to push for people to move there code to pxtools. But instead we should have a new page `Community tools` or similar where we can link to other tools that could be of interest to others. 
+* Search in PxWeb 2 on the start page
+  - After the upgrade of `i18next` the search on the first page has been broken. It always send `en` as language. There is a PR <https://github.com/PxTools/PxWeb2/pull/1088> that should fix this.
+* Should we be able to override language on savedqueries (`/sq/<sqid>`) in PxWeb 2?
+  - We decided to not support it for now. 
+
 
 # 2026-01-08
 
