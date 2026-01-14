@@ -3,6 +3,9 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 # 2026-01-20
 
+* Metadata links in PxWeb and in the API.
+    - Johannes will check and see the status for the work and return with whats left to do. See <https://github.com/PxTools/PxApiSpecs/pull/136> and <https://github.com/PxTools/PCAxis.Serializers/tree/main/PCAxis.Serializers/Util/Metaid#readme>
+    - SCB will have to add the product code in to there metadata database
 * Version number in PxWeb
 * Maintenance status in the API
 * Follow up: Issue in Parquet 511 (see previous meeting)
