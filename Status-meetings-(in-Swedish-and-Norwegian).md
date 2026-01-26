@@ -5,6 +5,7 @@
 # 2026-01-27
 * Change the default selection problem
 * Maintenance status in the API
+* Search index, add InfoFile and add possibility to configure what is searchable 
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 * Issues on GitHub
