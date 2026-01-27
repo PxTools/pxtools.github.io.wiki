@@ -15,7 +15,10 @@
 * Metadata links in PxWeb and in the API.
     - Johannes will check and see the status for the work and return with whats left to do. See <https://github.com/PxTools/PxApiSpecs/pull/136> and <https://github.com/PxTools/PCAxis.Serializers/tree/main/PCAxis.Serializers/Util/Metaid#readme>
     - SCB will have to add the product code in to their metadata database
+    - The is a static text, `labelStringFormat` for the links i the mappings file. We should have the possibility to specify/configure a function that can resolve a better text than. A default implementation that read a file containing the mapping information would probably be a good start. how the files are generated and how often would be up to eah organization.
 * Version number in PxWeb
+    - Modify the release pipeline so that embed the tag into index.html or in a separate file.
+    - SCB and SSB need to replicate this to our own pipeline.
 
 
 
