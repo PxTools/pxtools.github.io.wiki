@@ -3,12 +3,28 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # 2026-01-27
+* MATRIX in SQL parser
+  - UX gruppen tar upp det igen bara som info.
 * Change the default selection problem
+  - Info 
+  - Pertros kolla möjligheten att tömma cachen baserat på en viss tabell.
 * Maintenance status in the API
-* Search index, add InfoFile and add possibility to configure what is searchable 
+  - make it possible ta have a matanece message in a http header. Matainence planed YYYY-MM-DDTHH:MM:SS duration XX hours
+  - Petros kollar upp om det finns några lämpliga headers itifrån vad andra gör.
+* Search index, add InfoFile and add possibility to configure what is searchable
+  - 
+* Ta bort mabl tester som går mot dokuumentations reopot
+  - Ja, ta bort
+* Better documentation of that is in the index.
+  - Ja
+* Navigation/filter on level in search
+  - lägg till en parameter till tables för att filtrera på en viss nivå
+* Repeated row brakes do not work in markdown
+  - blanl blank NR * 2
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 * Issues on GitHub
+
 
 # 2026-01-20
 
