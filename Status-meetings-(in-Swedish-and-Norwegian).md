@@ -2,6 +2,11 @@
 
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
+# 2026-02-03
+* Routing in PxWeb for saved queries
+* Follow up on last meeting
+* Issues
+
 # 2026-01-27
 * MATRIX in SQL parser
   - UX gruppen tar upp det igen bara som info.
