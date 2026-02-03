@@ -12,15 +12,17 @@
 
 # 2026-02-03
 * Routing in PxWeb for saved queries  
-  `pxweb/sq/<id>` is routed to `pxweb/<lang>/table/<table-id>?sq=<id>&outputFormat=json-stat2`  
+  `pxweb/sq/<id>` should routed to `pxweb/<lang>/table/<table-id>?sq=<id>&outputFormat=json-stat2`  
 
-  Dokumentera när man ska använda vilken url
+  We should document that if you want to download the data instead of viewing it in PxWeb then you should use the API url like  
+  `<api-url>/savedqueries/<id>/data`.
 
 * Config files in PxWeb 2
-Vi vill frånkoppla versionen i PxWeb med ned nya generationen av PxWeb som vi kallar PxWeb 2. Tas upp på  framtida möte där fler kan delta.
-Ok, på att vi strukturera om konfig-filen och bara bumpar minor versionen det ska dock klart framgå i release notes att ändringen är breaking och kräver att att användaren behöver justera.
+  - It is ok to restructure the config file of PxWeb 2 so that settings that belong together are group together in a common group.
+  - This is a breaking change in the config but it is ok that we just bump the minor version. But we must inform about this very clear in the release notes.
+  - We should discuss that need to decouple the versioning of PxWeb from the name of the new generation of PxWeb that we call PxWeb 2.
 * Mandatory config
-Vi börjar med att uppdatera instruktionen för att konfigurera PxWeb så att det framgår vilka inställningar som är obligatoriska
+  - We will start by uppdatting the configuration instructions so that make clear of which settings are mandatory. 
 * Follow up on last meeting
   - Clear cache for specific table
   Inget bra sätt att itterera över saker i cachen i .NET 10 kommer man kunna itterera över Keys då skulle man kunna kolla om det finns nycklar som innehåller tabellid och i så fall rensa det ifrån cachen.
