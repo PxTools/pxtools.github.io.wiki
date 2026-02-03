@@ -3,15 +3,17 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 #2026-02-10
+* Decouple versioning of PxWeb with the PxWeb 2.
+* Possible solution to make the start page more efficient. 
 * Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 * Issues on GitHub
 
 # 2026-02-03
-* Routing in PxWeb for saved queries
-  /sq/<id> => pxweb/<lang>/table/<table-id>?sq=<id>&outputFormat=json-stat2
-              pxwebapi/savedqueries/<id>/data
+* Routing in PxWeb for saved queries  
+  `pxweb/sq/<id>` is routed to `pxweb/<lang>/table/<table-id>?sq=<id>&outputFormat=json-stat2`  
+
   Dokumentera när man ska använda vilken url
 
 * Config files in PxWeb 2
