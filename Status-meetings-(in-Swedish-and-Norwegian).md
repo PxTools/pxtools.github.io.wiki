@@ -5,30 +5,31 @@
 # 2026-02-03
 * Routing in PxWeb for saved queries
 * Follow up on last meeting
+  - Clear cache for specific table
+  - Suitable HTTP header for maintenance information.
+* Follow up: Issue in Parquet 511 (see previous meeting)
+* Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+* Issues on GitHub
 * Issues
 
 # 2026-01-27
 * MATRIX in SQL parser
-  - UX gruppen tar upp det igen bara som info.
-* Change the default selection problem
-  - Info 
-  - Pertros kolla möjligheten att tömma cachen baserat på en viss tabell.
+  - UX group will have it on the agenda next time.
+* Change the default selection problem, when changing from the algorithm to saved query or from one saved query to another if only the metadata or the default data extraction is cached. Then PxWeb will show inconsistent information.
+  - Petros will check if there is good way to clear the cache based on tableid.
 * Maintenance status in the API
-  - make it possible ta have a matanece message in a http header. Matainence planed YYYY-MM-DDTHH:MM:SS duration XX hours
-  - Petros kollar upp om det finns några lämpliga headers itifrån vad andra gör.
+  - make it possible ta have a maintenance message in a http header. Maintenance planed YYYY-MM-DDTHH:MM:SS duration XX hours
+  - Petros will check if there is any suitable http header for this already.
 * Search index, add InfoFile and add possibility to configure what is searchable
-  - 
-* Ta bort mabl tester som går mot dokuumentations reopot
-  - Ja, ta bort
+  - Yes, we will create a task for this into a comming sprint.
+* Can we remove mabl test on the pxtools.github.io repo.
+  - Yes
 * Better documentation of that is in the index.
-  - Ja
+  - Yes, we should make a task for this.
 * Navigation/filter on level in search
-  - lägg till en parameter till tables för att filtrera på en viss nivå
+  - Add parameter to tables endpoint to filter results to one level
 * Repeated row brakes do not work in markdown
-  - blanl blank NR * 2
-* Follow up: Issue in Parquet 511 (see previous meeting)
-* Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
-* Issues on GitHub
+  - We should have to have <blank> <blank> <New-Row> twice.
 
 
 # 2026-01-20
