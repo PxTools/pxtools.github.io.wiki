@@ -2,15 +2,31 @@
 
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
-# 2026-02-03
-* Routing in PxWeb for saved queries
-* Follow up on last meeting
-  - Clear cache for specific table
-  - Suitable HTTP header for maintenance information.
+#2026-02-10
+* Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 * Issues on GitHub
-* Issues
+
+# 2026-02-03
+* Routing in PxWeb for saved queries
+  /sq/<id> => pxweb/<lang>/table/<table-id>?sq=<id>&outputFormat=json-stat2
+              pxwebapi/savedqueries/<id>/data
+  Dokumentera när man ska använda vilken url
+
+* Config files in PxWeb 2
+Vi vill frånkoppla versionen i PxWeb med ned nya generationen av PxWeb som vi kallar PxWeb 2. Tas upp på  framtida möte där fler kan delta.
+Ok, på att vi strukturera om konfig-filen och bara bumpar minor versionen det ska dock klart framgå i release notes att ändringen är breaking och kräver att att användaren behöver justera.
+* Mandatory config
+Vi börjar med att uppdatera instruktionen för att konfigurera PxWeb så att det framgår vilka inställningar som är obligatoriska
+* Follow up on last meeting
+  - Clear cache for specific table
+  Inget bra sätt att itterera över saker i cachen i .NET 10 kommer man kunna itterera över Keys då skulle man kunna kolla om det finns nycklar som innehåller tabellid och i så fall rensa det ifrån cachen.
+  - Suitable HTTP header for maintenance information.
+X-Maintenance-Notice: start="2026-02-10T22:00Z"; duration="2h"
+X-Maintenance-Notice: start="2026-02-10T22:00Z"; duration="2h"; info="https://example.com/status"
+
+
 
 # 2026-01-27
 * MATRIX in SQL parser
