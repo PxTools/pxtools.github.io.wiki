@@ -3,7 +3,10 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 #2026-02-10
-* Possible solution to make the start page more efficient. 
+* Jan (https://statistics-norway.atlassian.net/browse/PXWEB2-1010)
+  - Låg prio kan göras.
+
+* Possible solution to make the start page more efficient
 * Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
 * Decouple versioning of PxWeb with the PxWeb 2.
 * Follow up: Issue in Parquet 511 (see previous meeting)
