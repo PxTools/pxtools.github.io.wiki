@@ -2,16 +2,24 @@
 
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
-#2026-02-10
-* Jan (https://statistics-norway.atlassian.net/browse/PXWEB2-1010)
-  - Låg prio kan göras.
-
-* Possible solution to make the start page more efficient
+# Future discussion topics
 * Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
 * Decouple versioning of PxWeb with the PxWeb 2.
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+
+
+# 2026-02-17
+* Keep selection when changing language <https://statistics-norway.atlassian.net/browse/PXWEB2-910>
+* Exclude zeros and missing rows Parquet? and JSON-STAT2? 
 * Issues on GitHub
+
+
+# 2026-02-10
+* Jan (https://statistics-norway.atlassian.net/browse/PXWEB2-1010)
+  - Can be done in PxWeb2 but has low priority.
+* Possible solution to make the start page more efficient
+  - Micke and Sjur are working on fix. We will see after that what will have to be done.
 
 # 2026-02-03
 * Routing in PxWeb for saved queries  
@@ -64,8 +72,6 @@ X-Maintenance-Notice: start="2026-02-10T22:00Z"; duration="2h"; info="https://ex
 * Version number in PxWeb
     - Modify the release pipeline so that embed the tag into index.html or in a separate file.
     - SCB and SSB need to replicate this to our own pipeline.
-
-
 
 # 2026-01-13
 
