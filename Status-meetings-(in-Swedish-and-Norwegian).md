@@ -10,8 +10,12 @@
 
 
 # 2026-02-17
+* Nya konfig uppdelningen i PxWeb2
+  - Önskemål om att kunna merga config och språkfiler så att man kan hantera nya tillägg enklare. Ny uppgift
+* Mabl tester
+  - Alla tester är inte helt ok testar saker som ändras naturligt. Uppgift för att se över dom så att de blir mer robusta. Kristin kollar först med Anita som ska göra något likanade för Statistikbanken.
 * Keep selection when changing language <https://statistics-norway.atlassian.net/browse/PXWEB2-910>
-* Exclude zeros and missing rows Parquet? and JSON-STAT2? 
+* Exclude zeros and missing rows Parquet? and JSON-STAT2?
 * Issues on GitHub
 
 
