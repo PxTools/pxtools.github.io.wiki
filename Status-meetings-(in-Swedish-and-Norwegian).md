@@ -8,6 +8,12 @@
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
+# 2026-02-24
+* Sökbar metaid, path
+  - uppgift <https://statistics-norway.atlassian.net/browse/PXWEB2-1028> + workshop kring sök
+* Decouple versioning of PxWeb with the PxWeb 2.
+  - Vara bakåtkompatibla undvia. konfig blir tillbaka till refinement.
+* Mkdocs maintenance status
 
 # 2026-02-17
 * Nya konfig uppdelningen i PxWeb2
