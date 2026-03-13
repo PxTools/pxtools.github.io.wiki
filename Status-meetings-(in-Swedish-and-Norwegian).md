@@ -8,6 +8,9 @@
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
+# 2026-03-17
+* Code/text in output from the API 
+
 # 2026-03-03
 
 * PR i Spec repo
