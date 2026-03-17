@@ -3,13 +3,18 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # Future discussion topics
-* Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
-* Decouple versioning of PxWeb with the PxWeb 2.
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # 2026-03-17
-* Code/text in output from the API 
+* Code/text in output from the API
+  - Bugg ny issue som får fixa, inga dubbla kolumner.
+* Contacts RAW-string differs between Px files, JSON-STAT2, and the PDF
+  - I core lägga till en RawContact samt uppdatera PX + JSONSTAT2 serialisern  så att den använder RAWContact (1036)
+* Exempelfil på metadata
+  - Vi kör på https://github.com/PxTools/PxApiSpecs/blob/feature/metaid-take-2/a_metaid_alt4.json
+  - Återstår att beskriva det så att det är non-breaking i specen PxWeb2 ska kunna funkar utan uppdatera enligt nya specen.
+
 
 # 2026-03-03
 
