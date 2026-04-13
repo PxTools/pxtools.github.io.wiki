@@ -6,6 +6,9 @@
 * Follow up: Issue in Parquet 511 (see previous meeting)
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
+# 2026-04-14
+* New paragraph division in footnotes, the solution
+
 # 2026-03-24
 - Imutable releases på GitHub
   - Börjar med att testa göra det för nuget-paketen.
@@ -17,9 +20,6 @@
   - Johannes och Rune testar ändra specen för att minska antalet typer av länkar.
 - PR från Johannes Search
   - Förenklat i search delen genom att ta bort Seracher klassen.
-# 2026-04-14
-* New paragraph division in footnotes, the solution
-
 
 # 2026-03-17
 * Code/text in output from the API
