@@ -17,6 +17,9 @@
   - Johannes och Rune testar ändra specen för att minska antalet typer av länkar.
 - PR från Johannes Search
   - Förenklat i search delen genom att ta bort Seracher klassen.
+# 2026-04-14
+* New paragraph division in footnotes, the solution
+
 
 # 2026-03-17
 * Code/text in output from the API
