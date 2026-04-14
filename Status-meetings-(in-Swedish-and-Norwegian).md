@@ -7,7 +7,7 @@
 * Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # 2026-04-14
-* New paragraph division in footnotes, the solution
+* **kl 14.30** New paragraph division in footnotes, the solution
 
 # 2026-03-24
 - Imutable releases på GitHub
