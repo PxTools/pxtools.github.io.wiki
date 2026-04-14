@@ -3,8 +3,9 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # Future discussion topics
-- Follow up: Issue in Parquet 511 (see previous meeting)
+- Follow up: [Issue in Parquet 511](https://github.com/PxTools/PxWebApi/issues/511) (see previous meeting)
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+- Remove `Microsoft.SourceLink.GitHub` dependency from all projects since it's not needed with .NET 8 SDK? [Dependabot Open PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+sourcelink+user%3APxTools)
 
 # 2026-04-14
 - Discontinued tables input from Jan and how to handle references to new tables.
