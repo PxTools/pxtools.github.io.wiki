@@ -3,11 +3,14 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # Future discussion topics
-* Follow up: Issue in Parquet 511 (see previous meeting)
-* Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+- Follow up: Issue in Parquet 511 (see previous meeting)
+- Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # 2026-04-14
-* **kl 14.30** New paragraph division in footnotes, the solution
+- Discontinued tables input from Jan and how to handle references to new tables.
+- Usage logging distinguish between PxWeb and "regular" API users.
+- Operators manual
+- **kl 14.30** New paragraph division in footnotes, the solution
 
 # 2026-03-24
 - Imutable releases på GitHub
