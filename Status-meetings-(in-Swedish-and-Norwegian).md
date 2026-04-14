@@ -6,6 +6,12 @@
 - Follow up: [Issue in Parquet 511](https://github.com/PxTools/PxWebApi/issues/511) (see previous meeting)
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - Remove `Microsoft.SourceLink.GitHub` dependency from all projects since it's not needed with .NET 8 SDK? [Dependabot Open PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+sourcelink+user%3APxTools)
+- Add Depandabot cooldown to all nuget repos?
+  ```yaml
+      cooldown:
+        default-days: 9
+  ```
+- Everyone, please try to visit <https://github.com/pulls/review-requested> daily to see what needs reviewing 🙏 
 
 # 2026-04-14
 - Discontinued tables input from Jan and how to handle references to new tables.
