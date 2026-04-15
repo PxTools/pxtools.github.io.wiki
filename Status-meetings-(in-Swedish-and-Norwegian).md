@@ -14,6 +14,7 @@
 - Everyone, please try to visit <https://github.com/pulls/review-requested> daily to see what needs reviewing 🙏 
 
 # 2026-04-14
+- UI Test with mabl and licenses.
 - Discontinued tables input from Jan and how to handle references to new tables.
 - Usage logging distinguish between PxWeb and "regular" API users.
 - Operators manual
