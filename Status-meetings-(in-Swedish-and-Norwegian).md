@@ -3,22 +3,35 @@
 > This part is only available in Swedish and contains meeting notes from the status meeting between SCB and Statistics Norway.
 
 # Future discussion topics
-- Follow up: [Issue in Parquet 511](https://github.com/PxTools/PxWebApi/issues/511) (see previous meeting)
+
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+- Follow up: Info Imutable releases.
+- Discontinued tables input from Jan and how to handle references to new tables.
+- Usage logging distinguish between PxWeb and "regular" API users.
+- Operators manual
+- PR
+
+# 2026-04-16
+- UI Test with mabl and licenses.
+ - Kritin kollar på SSB och Petros kollar med Karl.
+- Follow up: [Issue in Parquet 511](https://github.com/PxTools/PxWebApi/issues/511) (see previous meeting)
+  - Vi använder inte TimeValu utan Code om det finns
 - Remove `Microsoft.SourceLink.GitHub` dependency from all projects since it's not needed with .NET 8 SDK? [Dependabot Open PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+sourcelink+user%3APxTools)
+  - Vi tar bort dessa
 - Add Depandabot cooldown to all nuget repos?
   ```yaml
       cooldown:
         default-days: 9
   ```
+  - Ja, vi gör det i samma PR.
+- Repos som icke har issues aktiverat. Ska vi aktivera det?
+  - Vi skapar ett projekt där alla repositorys som har issues är med i. Johannes gör ett utkast till kommande möte.
 - Everyone, please try to visit <https://github.com/pulls/review-requested> daily to see what needs reviewing 🙏 
-
-# 2026-04-14
-- UI Test with mabl and licenses.
-- Discontinued tables input from Jan and how to handle references to new tables.
-- Usage logging distinguish between PxWeb and "regular" API users.
-- Operators manual
+  - Påminnelse till alla att titta på PR för att det inte ska ligga där aldeles för länge.
 - **kl 14.30** New paragraph division in footnotes, the solution
+  - Vi gör en PR så kan man testa på SCB och SSB.
+  - Vi bör inte använda andra markdown funktioner än för länkar och nytt stycke i våra fotnoter.
+
 
 # 2026-03-24
 - Imutable releases på GitHub
