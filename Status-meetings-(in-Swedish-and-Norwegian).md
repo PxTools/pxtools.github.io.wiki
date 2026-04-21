@@ -5,11 +5,31 @@
 # Future discussion topics
 
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
-- Follow up: Info Imutable releases.
+- PR(Rune): PxWebApi .NET 10 Upgrade
+
+# 2026-04-21
+- Follow up: Mabl usage
+  - Petros kollar med Erik
 - Discontinued tables input from Jan and how to handle references to new tables.
-- Usage logging distinguish between PxWeb and "regular" API users.
+  - Vi vill få ut discontinued information på både metadata och data för Px och Json-stat2. Ny uppgift.
+  - Ersatt av länk en eller flera tabeller, länkar till andra organisationer/databaser. Vi kollar internt och återkommer till detta i ett snare möte.
 - Operators manual
+  - Ny uppgift. Petros skapar en placholder i Pxtools.
+- Follow up: Info Imutable releases.
+  - Draft->Triggras workflow manuellt -> Published
+- Usage logging distinguish between PxWeb and "regular" API users.
+  - Vi vänter med dena och synkar med byte av api-klient i PxWeb
+- Issues
+  - https://github.com/PxTools/PxWebApi/issues/572
+    - Petros will investigate and try to reproduce
+  - https://github.com/PxTools/PxWeb2/issues/1229
+    - Vi hanterar det på tekniskskuld möten.
+  - https://github.com/PxTools/PxWebApi/issues/564
+    - Markerad som bug som ska rättas.
 - PR
+  - [Issue in Parquet 511](https://github.com/PxTools/PxWebApi/issues/511) (see previous meeting)
+    - Vändringar från förra vecka har blivit implementerade.
+
 
 # 2026-04-16
 - UI Test with mabl and licenses.
