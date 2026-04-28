@@ -166,7 +166,7 @@ X-Maintenance-Notice: start="2026-02-10T22:00Z"; duration="2h"; info="https://ex
     - SCB will have to add the product code in to their metadata database
     - The is a static text, `labelStringFormat` for the links i the mappings file. We should have the possibility to specify/configure a function that can resolve a better text than. A default implementation that read a file containing the mapping information would probably be a good start. how the files are generated and how often would be up to eah organization.
 * Version number in PxWeb
-    - Modify the release pipeline so that embed the tag into index.html or in a separate file.
+    - Modify the release pipeline so that embed the tag into index.html or in a separate file (PXWEB2-982).
     - SCB and SSB need to replicate this to our own pipeline.
 
 # 2026-01-13
