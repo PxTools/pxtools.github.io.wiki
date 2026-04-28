@@ -5,7 +5,18 @@
 # Future discussion topics
 
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
-- PR(Rune): PxWebApi .NET 10 Upgrade
+
+# 2026-04-21
+- Ny bygg i parquet serializeren
+  - Time scale parsing säkert vart det ligger, SSB kollar vidare och skapar en issue.
+  - Decimalhantering samma sak här SSB undersöker vidare.
+  - Notice på releasen om att det finns en bugg.
+  - Kommunicera ut status för parquet formatet under utveckling. (Petros uppdaterar i dokumentationen på pxtools)
+- Issues
+  - Bugg i PcAxis.Core på Linux
+- PR
+  - (Rune): PxWebApi .NET 10 Upgrade
+  - Petros Exclude zero
 
 # 2026-04-21
 - Follow up: Mabl usage
