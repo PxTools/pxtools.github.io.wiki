@@ -4,6 +4,7 @@
 
 # Future discussion topics
 
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools&type=issues&state=open&s=created&o=desc)
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # 2026-04-21
