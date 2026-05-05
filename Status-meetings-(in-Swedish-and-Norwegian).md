@@ -7,8 +7,21 @@
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools&type=issues&state=open&s=created&o=desc)
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
+# 2026-05-05
+- Ny bugg i parquet serializeren
+  - Rättning på ArgumentException som ska catchas 
+  - Rune Uppdaterar med info på PxRTools om att parquet är en exprimential
+  - Överväga ändra DataField till DecimalField
+- Info: Nytt fält i API:et för ersatta tabeller kan vara 0 till många
+
+- [Issues](https://github.com/search?q=org%3APxTools+&type=issues&s=created&o=desc)
+
+- PR
+  - Petros Virtual root <https://github.com/PxTools/PxWebApi/pull/590>
+  - Petros fix i PcAxis.Core på Linux <https://github.com/PxTools/PCAxis.Core/pull/114>
+
 # 2026-04-28
-- Ny bygg i parquet serializeren
+- Ny bugg i parquet serializeren
   - Time scale parsing säkert vart det ligger, SSB kollar vidare och skapar en issue.
   - Decimalhantering samma sak här SSB undersöker vidare.
   - Notice på releasen om att det finns en bugg.
