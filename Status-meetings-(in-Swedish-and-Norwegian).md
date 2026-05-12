@@ -4,8 +4,24 @@
 
 # Future discussion topics
 
-- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools&type=issues&state=open&s=created&o=desc)
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+
+# 2026-05-12
+- Owners gruppen på PxTools.
+  - Vi tar bort alla owners förutom Rune Johannes, Micke och Petros.
+  - Gruppen `pxweb-triange` ska användas för att lägga till användare som ska kunna hantera issues och backloggen.
+- Vem som får göra vad i de olika repositories
+  - Ändrade från admin till maintainer på PxWeb2
+  - Vi skulle kunna skapa en regel Rule som begränsar vem som kan skapa taggar enligt en viss namnsättning.
+- Behörighetskontrollsrutan i PxWeb.
+  - Bode inte vara något problem att gp vidare på föreslagen lösning.
+- [Issues](https://github.com/search?q=org%3APxTools+&type=issues&s=created&o=desc)
+  - <https://github.com/PxTools/PxWebApi/issues/595> För att synliggöra issuen med parquet.
+  - <https://github.com/PxTools/PxWebApi/issues/593> Dubblett på <https://github.com/PxTools/pxtools-project/issues/24>
+
+- PR
+  - I gammla PxWeb får man fel i URL som genereras för API v2 när man har RaemoveSibleContent = true och kör sparad fråga för att komma till tabellen. <https://github.com/statisticssweden/PxWeb/pull/782>
 
 # 2026-05-05
 - Ny bugg i parquet serializeren
