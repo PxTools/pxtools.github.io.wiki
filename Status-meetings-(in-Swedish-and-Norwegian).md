@@ -8,6 +8,19 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
 
+# 2026-05-19
+- Info: DSt har erbjudit sig att skapa en förenklad installation av API:et. Åsa har skickar info om PR för ett Powershellskript som göra en enkel installation. Kanske kan vara till inspiration.
+- Info: DSt vill ha en dialog kring MCP med oss. Förslag på synkmöte med DSt kring detta. Åsa drar detta vidare dem.
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - <https://github.com/PxTools/pxtools.github.io/issues/60> Ser ut att vara enklat att byta.
+  - Rune har skapat issues för alla kända buggar för parquet och gjort en [PR](https://github.com/PxTools/pxtools.github.io/pull/58) på information om parquet formatet på pxtools. Rune Uppdaterar issues för att återinföra parquet formatat i PxWeb så att den läser formaten från konfig parquet ska vara disablat. Petros gör en ny issue på PxWeb där den ska uppdatera konfig i PxWeb utifrån konfig i API:et.  
+    - <https://github.com/PxTools/PxWebApi/issues/597>
+    - <https://github.com/PxTools/PxWebApi/issues/596>
+    - <https://github.com/PxTools/PxWebApi/issues/595>
+- PR
+  - Oyvind <https://github.com/statisticssweden/PxWeb/pull/785> Rättning av en bugg vid check av RemoveSingleContents 
+
+
 # 2026-05-12
 - Owners gruppen på PxTools.
   - Vi tar bort alla owners förutom Rune Johannes, Micke och Petros.
