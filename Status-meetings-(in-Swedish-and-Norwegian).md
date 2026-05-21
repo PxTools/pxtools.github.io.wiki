@@ -9,7 +9,8 @@
 - [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
 
 # 2026-05-26
-- Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. 
+- Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
+- Fråga: Vilka på SSB jobbar med Metadatasystemen och kopplingen till Statistikdatabasen möte med SCB.
   
 # 2026-05-19
 - Info: DSt har erbjudit sig att skapa en förenklad installation av API:et. Åsa har skickar info om PR för ett Powershellskript som göra en enkel installation. Kanske kan vara till inspiration.
