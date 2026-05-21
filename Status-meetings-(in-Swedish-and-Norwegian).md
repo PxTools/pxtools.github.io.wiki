@@ -8,6 +8,9 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
 
+# 2026-05-26
+- Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. 
+  
 # 2026-05-19
 - Info: DSt har erbjudit sig att skapa en förenklad installation av API:et. Åsa har skickar info om PR för ett Powershellskript som göra en enkel installation. Kanske kan vara till inspiration.
 - Info: DSt vill ha en dialog kring MCP med oss. Förslag på synkmöte med DSt kring detta. Åsa drar detta vidare dem.
