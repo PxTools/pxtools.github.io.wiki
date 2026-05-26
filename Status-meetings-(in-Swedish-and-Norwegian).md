@@ -10,8 +10,16 @@
 
 # 2026-05-26
 - Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
+  - SSB återanvänder tidigare fotnoter som inte längre används. De är inte helt nöjda med lösningen. Producenter kan ändra texten för vissa typer av fotnoter.
 - Fråga: Vilka på SSB jobbar med Metadatasystemen och kopplingen till Statistikdatabasen möte med SCB.
+  - Petros återkommer med vad som önskar diskuteras om man ska få till ett möte så att det blir rätt personer.
 - SCB: Önskemål om att kunna flagga tabeller som hvd:er.
+  - Det finns intresse på sikt för SSB också att kunna flagga hvd:er
+  - Olika alternativ att få in det i datamodellen, Bygga vidare på samma lösning som _official statistics_, attribut, tags på tabeller, ny kolumn etc.
+  - API:et har tags kanske official statistics hvd etc borde vara taggar på tabellen, det borde även gå att filtrera på taggar i API:et och i PxWeb (startsidan). 
+  - Rune visade <https://dataportal.ssb.no/>
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - Inga nya issues
   
 # 2026-05-19
 - Info: DSt har erbjudit sig att skapa en förenklad installation av API:et. Åsa har skickar info om PR för ett Powershellskript som göra en enkel installation. Kanske kan vara till inspiration.
