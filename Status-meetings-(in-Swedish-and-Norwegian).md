@@ -10,6 +10,7 @@
 
 # 2026-06-02
 How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
+Discuss solution https://statistics-norway.atlassian.net/browse/PXWEB2-870
 
 # 2026-05-26
 - Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
