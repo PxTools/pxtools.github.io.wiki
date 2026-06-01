@@ -8,6 +8,9 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
 
+# 2026-06-02
+How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
+
 # 2026-05-26
 - Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
   - SSB återanvänder tidigare fotnoter som inte längre används. De är inte helt nöjda med lösningen. Producenter kan ändra texten för vissa typer av fotnoter.
