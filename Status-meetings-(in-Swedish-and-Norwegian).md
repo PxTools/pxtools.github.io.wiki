@@ -9,9 +9,9 @@
 - [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
 
 # 2026-06-02
-How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
+- How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
 Discuss solution https://statistics-norway.atlassian.net/browse/PXWEB2-870
-
+- Geografiska varabler i API:et vilka är geografiska och vilken nivå?
 # 2026-05-26
 - Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
   - SSB återanvänder tidigare fotnoter som inte längre används. De är inte helt nöjda med lösningen. Producenter kan ändra texten för vissa typer av fotnoter.
