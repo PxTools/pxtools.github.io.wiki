@@ -10,9 +10,20 @@
 
 # 2026-06-02
 - How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
+  - Vi har alla React-komponentera i ett eget package. Det kommer förmodligen blir nya React-komponenter för varje diagramtyp (vi borde publicera den på NPM)
+  - Micke kollar med Peter Johansson hur man skulle kunna paketera React-komponenterna så att de kan embeddas i html sidor eller andra tekniker.
 - Geografiska varabler i API:et vilka är geografiska och vilken nivå? [https://statistics-norway.atlassian.net/browse/PXWEB2-870](https://statistics-norway.atlassian.net/browse/PXWEB2-870)
+  - _Alternativ 1_ - Vi skulle kunna lägga till alla kodlistor (värdemängder och grupperingar) för GEO-variabeln till varje tabell. Dock kanske det inte riktigt är det som efterfrågas se <https://www.ssb.no/statbank/table/07459> där det finns olika indelningar för kommun. Man vill antigen se det som en och samma enligt förslaget.
+  - _Alternativ 2_ - Vi skulle behöva ändra i våra modeller så detta stödjs som i förslaget. Konsekvensen är att detta blir en större uppgift.
+  - Vi tar upp det på nästa refinement.
 - Kompetensspridning API-utveckling?
-
+  - Ja, det är bra om fler kan vara med och lösa sådanna uppgifter. Som ett första steg planerar vi in API-uppgifter i kommande sprintar och vi tar upp dessa uppgifter på refinemnet.
+- Sökindex
+  - emnestruktur <StndAnalyzer> kortnavn <KeywordAnalyzer case insensitiv>
+  - Maintable-id <KeywordAnalyzer case insensitiv>
+  - Metaid <KeywordAnalyzer case insensitiv>
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - Togs inte upp.
 # 2026-05-26
 - Fråga: Hur hanterar SSB sorteringsordningen på fotnoter. Är SSB nöjda med lösningen? Kan producenter själva administrera dessa.
   - SSB återanvänder tidigare fotnoter som inte längre används. De är inte helt nöjda med lösningen. Producenter kan ändra texten för vissa typer av fotnoter.
