@@ -10,7 +10,6 @@
 
 # 2026-06-02
 - How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
-Discuss solution https://statistics-norway.atlassian.net/browse/PXWEB2-870
 - Geografiska varabler i API:et vilka är geografiska och vilken nivå? [https://statistics-norway.atlassian.net/browse/PXWEB2-870](https://statistics-norway.atlassian.net/browse/PXWEB2-870)
 - Kompetensspridning API-utveckling?
 
