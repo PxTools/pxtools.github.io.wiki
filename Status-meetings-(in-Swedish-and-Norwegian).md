@@ -6,9 +6,22 @@
 
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
-- [Enable Parquet file format](https://github.com/PxTools/PxWeb2/issues/1240)
+
+
+# 2026-06-10
+- Standalone chart
+  - PoC har gjorts på att köra diagramkomponenterna standalone utan PxWeb med goda resultat och som demonstrerades
 - Handle error from indexing + removed table
-- SDMX output format
+  - Petros kollar med Team Uno vad som gick fel vid indexeringen. Kan vara en bug som måste rättas.
+  - Lägga till en funktion för att plocka bort en tabell ifrån sökindexet.
+- SDMX output format vad hände med den och Kan den användas för interntinell rapportering.
+  - Koden finns kvar. Men eftersom varken SB eller SSB hade den på sin hemsida så har vi inte tagit med den i API:et.
+  - Om dessa kan användas för internatinellrapportering beror på hur metadata för tabellerna ser ut. DSt använder SDMX-genereringen och de har skapat upp tabeller i databasen som överensstämmer med DSD:erna.
+  - DSt har i sin backlog att försöka implementera SDMX 3, men det ligger i en obestämd framtid.  
+- Saved query fråga kan man se själva API:frågan 
+  - Ja, antigen ta id från sparade frågan och gå mot API-endpointen som visar innehållet av den sparade frågan eller köra den i PxWeb oh där titta under Save/API Query.
+  - Vi behöver dokumnetera mer om hur den fungerar för slutanvändare. 
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 
 # 2026-06-02
 - How to implement graph in PxWeb2? https://github.com/PxTools/pxtools-project/issues/105
