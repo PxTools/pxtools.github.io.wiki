@@ -8,7 +8,8 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # 2026-06-16
-Hur fungerar det att manuellt sortera när man har px-filer? Det ska gå med en txt-fil men "Vi må teste at dette forsatt fungerer i PxWebApi og utvide [eksempeldatabasen](https://github.com/PxTools/PxWebApi/tree/main/PxWeb/wwwroot/Database) slik at vi kan skrive noe tester på det."
+- Hur fungerar det att manuellt sortera när man har px-filer? Det ska gå med en txt-fil men "Vi må teste at dette forsatt fungerer i PxWebApi og utvide [eksempeldatabasen](https://github.com/PxTools/PxWebApi/tree/main/PxWeb/wwwroot/Database) slik at vi kan skrive noe tester på det."
+- Behov av att kunna rendera länkar i global alert se även <https://statistics-norway.atlassian.net/browse/PXWEB2-948>
 
 # 2026-06-10
 - Standalone chart
