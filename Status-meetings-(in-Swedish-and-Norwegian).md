@@ -7,6 +7,10 @@
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
+# Till möte efter sommaren
+- Förslag på nordiskt databasmöte och diskutera nya behov och ändringar i CNMM-databasen
+
+
 # 2026-06-16
 - Behov av att kunna rendera länkar i global alert se även <https://github.com/PxTools/pxtools-project/issues/42>
   - Vi väntar med <https://github.com/PxTools/pxtools-project/issues/42> men vi gör en mellan variant där vi enbart byter text renderingen till en markdown rendering. Åsa ordnar med en ny uppgift.
