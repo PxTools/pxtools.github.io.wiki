@@ -15,7 +15,7 @@
 - Behov av att kunna rendera länkar i global alert se även <https://github.com/PxTools/pxtools-project/issues/42>
   - Vi väntar med <https://github.com/PxTools/pxtools-project/issues/42> men vi gör en mellan variant där vi enbart byter text renderingen till en markdown rendering. Åsa ordnar med en ny uppgift.
 - Hur fungerar det att manuellt sortera när man har px-filer? Det ska gå med en txt-fil men "Vi må teste at dette forsatt fungerer i PxWebApi og utvide [eksempeldatabasen](https://github.com/PxTools/PxWebApi/tree/main/PxWeb/wwwroot/Database) slik at vi kan skrive noe tester på det."
-  - Åsa skapar en ny uppgift för att ta fram dokumentation kring hur det fungerar med databaser baserade på PX-filer.
+  - Åsa skapar en ny uppgift för att ta fram dokumentation kring hur det fungerar med databaser baserade på PX-filer. Åsa kollar med den SAM som hade problem. 
 - Var ska färgerna till diagrammen ligga? I config eller där övriga färger ligger?
   - Vi lägger filerna i css med övriga färger
 - Banner för PxWeb 2 för att visa vilken miljö som man befinner sig i.
@@ -23,6 +23,7 @@
 - Fel vid delindexering när tabeller blivit borttagna
   - Om det inte går att hämta information om en tabell under en uppdateringa av indexet så ska vi betrakta tabellen som borttagen.
   - Man får gå via API:et för att se om en indexering har gått bra. Vi skickar inga mail.
+[(https://github.com/PxTools/pxtools-project/issues/137)](https://github.com/PxTools/pxtools-project/issues/137 )
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
   - Inga nya issues
 
