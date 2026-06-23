@@ -7,8 +7,8 @@
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
-# Till möte efter sommaren
-- Förslag på nordiskt databasmöte och diskutera nya behov och ändringar i CNMM-databasen
+# To meeting after summer holidays
+- Nordic meeting to discuss needs and changes in CNMM (for example regional variables)
 
 
 # 2026-06-16
