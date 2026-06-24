@@ -8,7 +8,7 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
 # To meeting after summer holidays
-- Nordic meeting to discuss needs and changes in CNMM (for example regional variables [text](https://github.com/PxTools/pxtools-project/issues/47)](https://github.com/PxTools/pxtools-project/issues/47)
+- Nordic meeting to discuss needs and changes in CNMM (for example regional variables [text](https://github.com/PxTools/pxtools-project/issues/47)]
 
 
 # 2026-06-16
