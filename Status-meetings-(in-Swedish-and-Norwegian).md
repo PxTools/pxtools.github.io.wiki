@@ -15,9 +15,9 @@
 
 # 2026-06-16
 - Behov av att kunna rendera länkar i global alert se även <https://github.com/PxTools/pxtools-project/issues/42>
-  - Vi väntar med <https://github.com/PxTools/pxtools-project/issues/42> men vi gör en mellan variant där vi enbart byter text renderingen till en markdown rendering. Åsa ordnar med en ny uppgift. [Links in global alert](https://github.com/PxTools/pxtools-project/issues/181)
+  - Vi väntar med <https://github.com/PxTools/pxtools-project/issues/42> men vi gör en mellan variant där vi enbart byter text renderingen till en markdown rendering. **Åsa ordnar med en ny uppgift**. [Links in global alert](https://github.com/PxTools/pxtools-project/issues/181)
 - Hur fungerar det att manuellt sortera när man har px-filer? Det ska gå med en txt-fil men "Vi må teste at dette forsatt fungerer i PxWebApi og utvide [eksempeldatabasen](https://github.com/PxTools/PxWebApi/tree/main/PxWeb/wwwroot/Database) slik at vi kan skrive noe tester på det."
-  - Åsa skapar en ny uppgift för att ta fram dokumentation kring hur det fungerar med databaser baserade på PX-filer. Åsa kollar med den SAM som hade problem. Två uppgifter finns nu: En för buggen och en för dokumentationen [[Sorting table list at starting page 182](https://github.com/PxTools/pxtools-project/issues/182)](url)
+  - **Åsa skapar en ny uppgift** för att ta fram dokumentation kring hur det fungerar med databaser baserade på PX-filer. Åsa kollar med den SAM som hade problem. Två uppgifter finns nu: En för buggen och en för dokumentationen [Sorting table list at starting page 182](https://github.com/PxTools/pxtools-project/issues/182)
 - Var ska färgerna till diagrammen ligga? I config eller där övriga färger ligger?
   - Vi lägger filerna i css med övriga färger
 - Banner för PxWeb 2 för att visa vilken miljö som man befinner sig i.
