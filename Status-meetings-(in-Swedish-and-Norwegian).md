@@ -4,6 +4,8 @@
 
 # Future discussion topics
 
+- See issue <https://github.com/PxTools/PxWebApi/issues/51>
+
 - Sweden has centrally controlled node version that is too old, EOL as of a month or two ago. Affects package-lock file (removes fields newer npm versions add) and does not work with how the cooldown is setup in pxweb2. (Added by Sjur)
 
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
