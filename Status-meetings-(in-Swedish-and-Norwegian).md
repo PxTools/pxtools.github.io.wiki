@@ -5,11 +5,11 @@
 # Future discussion topics
 
 - See issue <https://github.com/PxTools/PxWebApi/issues/51>
-
 - Sweden has centrally controlled node version that is too old, EOL as of a month or two ago. Affects package-lock file (removes fields newer npm versions add) and does not work with how the cooldown is setup in pxweb2. (Added by Sjur)
-
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
+- CELLNOTE(X) is missing JSON-STAT2 and in PxWeb.
+
 
 # 2026-08-11
 - Nordic meeting to discuss needs and changes in CNMM (for example: teckenförklaring/tabell?, sortering av fotnoter, knyta tabeller till flera ämnen (primär/sekundär tabell),  regional variables [Filter for regional level](https://github.com/PxTools/pxtools-project/issues/47)]
