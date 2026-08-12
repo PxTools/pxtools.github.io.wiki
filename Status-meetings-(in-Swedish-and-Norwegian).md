@@ -15,8 +15,8 @@
 - Sweden has centrally controlled node version that is too old, EOL as of a month or two ago. Affects package-lock file (removes fields newer npm versions add) and does not work with how the cooldown is setup in pxweb2. (Added by Sjur)
   - Petros kollar rutiner för uppgraderin och återkopplar.
 - CELLNOTE(X) is missing JSON-STAT2 and in PxWeb.
-  - Åsa skapar en ny issue så tar vi det därifrån
-- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - Åsa skapar en ny issue så tar vi det därifrån [[Issue 1430](https://github.com/PxTools/PxWeb2/issues/1430)] 
+- New/open issues on [[PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc)]
 - PR
 
 # 2026-06-16
