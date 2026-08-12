@@ -13,9 +13,9 @@
 - Nordic meeting to discuss needs and changes in CNMM for example: teckenförklaring/tabell?, sortering av fotnoter, knyta tabeller till flera ämnen (primär/sekundär tabell), regional variables [[Filter for regional level](https://github.com/PxTools/pxtools-project/issues/47)]
    - Åsa bokar möte på SCB för att hitta ansvarig
 - Sweden has centrally controlled node version that is too old, EOL as of a month or two ago. Affects package-lock file (removes fields newer npm versions add) and does not work with how the cooldown is setup in pxweb2. (Added by Sjur)
-  - Petros kollar rutiner för uppgraderin och återkopplar.
+  - Petros kollar rutiner för uppgradering och återkopplar.
 - CELLNOTE(X) is missing JSON-STAT2 and in PxWeb.
-  - Åsa skapar en ny issue så tar vi det därifrån [[Issue 1430](https://github.com/PxTools/PxWeb2/issues/1430)] 
+  - Åsa skapar en ny issue så tar vi det därifrån. (issue fanns i projektet [[Issue 1430](https://github.com/PxTools/PxWeb2/issues/126)] 
 - New/open issues on [[PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc)]
 - PR
 
