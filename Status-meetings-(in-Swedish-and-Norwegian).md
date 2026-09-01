@@ -8,32 +8,10 @@
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 
-# 2026-08-25
-- New PxWebApi release (Rune)
-  - PCAxis.Sql (System.Security.Cryptography.Xml)
-    - Vi tar in PCAxis.Core uppdateringar innan vi gör en ny release.
-    - Petros Ny Issue ta bort våra egna paket från cooldown för dependabot. 
-  - release please
-    - Tumme upp (Rune skapar issue på det)
-
-- Possible New features PxWebApi (Rune)
-  - Scheduled admin tasks 
-    - Rune skiver en ny issue på detta
-  - Reindex on startup?
-
-  - https://isitagentready.com/
-    - /.well-known/api-catalog
-    - Kan finnas någåt från Microsoft som man kan använda för att generera /.well-known/api-catalog
-
-- RefPeriod should be multi lingual i Paxiom
-  - Petros ny issue på det.
-
-- Px-meeting
-
-- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
-
 # 2026-08-18
 - Trusted publishing for Nuget packages (Petros)
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+
 
 # 2026-08-11
 - Nordic meeting to discuss needs and changes in CNMM for example: teckenförklaring/tabell?, sortering av fotnoter, knyta tabeller till flera ämnen (primär/sekundär tabell), regional variables [[Filter for regional level](https://github.com/PxTools/pxtools-project/issues/47)]
