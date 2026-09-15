@@ -10,6 +10,8 @@
 
 # 2026-09-15
 - Routines for API-issues. Can they follow the same as other issues? How to communicate changes? Documentation
+- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase?
+- In API searches, &includeDiscontinued=false is now the default. Was &includeDiscontinued=true the default before?
 
 # 2026-09-01
 - Bug fix in search <https://github.com/PxTools/PxWebApi/pull/672>
