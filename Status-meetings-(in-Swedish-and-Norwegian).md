@@ -10,7 +10,7 @@
 
 # 2026-09-15
 - Routines for API-issues. Can they follow the same as other issues? How to communicate changes? Documentation
-- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase?
+- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase? Example: https://www.qa.ssb.no/statbank/?query=inntekter+for+bosatte
 - In API searches, &includeDiscontinued=false is now the default. Was &includeDiscontinued=true the default before?
 
 # 2026-09-01
