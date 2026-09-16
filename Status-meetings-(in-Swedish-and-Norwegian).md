@@ -10,8 +10,14 @@
 
 # 2026-09-15
 - Routines for API-issues. Can they follow the same as other issues? How to communicate changes? Documentation
-- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase? Example: https://www.qa.ssb.no/statbank/?query=inntekter+for+bosatte
+  - Vi skapar release innan uppdatering av den svenska beta-site
+  - Vi releasar oftare
+- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase? Example: https://www.qa.ssb.no/statbank/?query=inntekter+foor+bosatte
+  - Ändra tillbaka till OR i API:et och ändra i PxWeb att AND görs om man har flera sökord.
 - In API searches, &includeDiscontinued=false is now the default. Was &includeDiscontinued=true the default before?
+  - Nej, inga förändringar PxWeb skickar includeDiscontinuye=true.
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+
 
 # 2026-09-01
 - Bug fix in search <https://github.com/PxTools/PxWebApi/pull/672>
