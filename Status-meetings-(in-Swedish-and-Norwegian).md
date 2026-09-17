@@ -12,7 +12,7 @@
 - Routines for API-issues. Can they follow the same as other issues? How to communicate changes? Documentation
   - Vi skapar release innan uppdatering av den svenska beta-site
   - Vi releasar oftare
-- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase? Example: https://www.qa.ssb.no/statbank/?query=inntekter+foor+bosatte
+- Stop words were earlier ignored in search, but now will give 0 hits also combined with other search words, if not part of a phrase? Example: https://www.qa.ssb.no/statbank/?query=inntekter+for+bosatte
   - Ändra tillbaka till OR i API:et och ändra i PxWeb att AND görs om man har flera sökord.
 - In API searches, &includeDiscontinued=false is now the default. Was &includeDiscontinued=true the default before?
   - Nej, inga förändringar PxWeb skickar includeDiscontinuye=true.
