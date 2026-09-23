@@ -33,16 +33,16 @@
     - Vi tar in PCAxis.Core uppdateringar innan vi gör en ny release.
     - Petros Ny Issue ta bort våra egna paket från cooldown för dependabot. 
   - release please
-    - Tumme upp (Rune skapar issue på det)
+    - Tumme upp ([Rune skapar issue på det](https://github.com/PxTools/PxWebApi/issues/707)) 
 
 - Possible New features PxWebApi (Rune)
-  - Scheduled admin tasks 
-    - Rune skiver en ny issue på detta
-  - Reindex on startup?
+  - Scheduled admin tasks / Reindex on startup?
+    - [Rune skiver en ny issue på detta](https://github.com/PxTools/PxWebApi/issues/711)
 
   - https://isitagentready.com/
     - /.well-known/api-catalog
     - Kan finnas någåt från Microsoft som man kan använda för att generera /.well-known/api-catalog
+    - [Rune skiver en ny issue på detta](https://github.com/PxTools/PxWebApi/issues/712)
 
 - RefPeriod should be multi lingual i Paxiom
   - Petros ny issue på det.
