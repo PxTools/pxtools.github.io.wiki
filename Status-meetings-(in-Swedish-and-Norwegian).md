@@ -10,6 +10,9 @@
 
 # 2026-10-06
 - International px-meeting
+- User guide (PxWebApi v2): errors in examples and syntax (Jan B. asked Claude to propose improvements) 
+[pxtools-user-guide-issue.md](https://github.com/user-attachments/files/33103359/pxtools-user-guide-issue.md)
+
 
 # 2026-09-29
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
