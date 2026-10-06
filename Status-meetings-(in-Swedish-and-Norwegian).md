@@ -10,8 +10,19 @@
 
 # 2026-10-06
 - International px-meeting
-- User guide (PxWebApi v2): errors in examples and syntax (Jan B. asked Claude to propose improvements) 
+  - Går igenom utkast på presentationer dmorgonen den 16:e okt
+- User guide (PxWebApi v2): errors in examples and syntax (Jan B. asked Claude to propose improvements)
 [pxtools-user-guide-issue.md](https://github.com/user-attachments/files/33103359/pxtools-user-guide-issue.md)
+  - Bjarte skapar en issue och Åsa kompletterar med information från en annan användare som har haft likande synpunkter.
+- PxWeb classic, kommer det en ny version?
+  - Det kommer en i år med säkerhetsuppdateringar.
+  - Ska vi sätta en end-of-life? Vi diskuterar inter och återkommer till frågan.
+- Bulk download
+  - Team Uno
+- PR för tillåta fler tecken.
+  - Ny PR där det går att konfa regex som ska användas.
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+- Go through issue in the `No refinement status` column on the board <https://github.com/orgs/PxTools/projects/6>
 
 
 # 2026-09-29
