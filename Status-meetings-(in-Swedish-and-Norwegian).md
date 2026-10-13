@@ -7,11 +7,6 @@
 - See issue <https://github.com/PxTools/PxWebApi/issues/51>
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
-- Dokumentasjon av lagret spørring og valg av filformat (også sendt til Petros på e-post 30. september):
-  - Hans har kommentert i denne: https://github.com/PxTools/pxtools-project/issues/79
-  - Vi diskuterte den i UX-møte 30. september (Maren, Bjarte, Vivianne og Åsa), og tenker at vi må dokumentere og informere tydeligere om at valg av filformat for lagrede spørringer støttes i API-et, men ikke i PxWeb (enda). Og også at vi må anbefale API-et for automatiserte uttrekk.
-  - Det står litt her https://www.pxtools.net/Other/changes-in-savedquery-usage/, men ingenting om hvordan en «velger» ulike format. Det står det kun om i denne https://github.com/PxTools/pxtools-project/issues/79.
-  - Kan noen (som kan API) oppdatere dokumentasjonen i PxTools? Så kan vi vise til dokumentasjonen som et svar til Hans?
 
 # 2026-10-13
 - Dokumentasjon av lagret spørring og valg av filformat (også sendt til Petros på e-post 30. september):
