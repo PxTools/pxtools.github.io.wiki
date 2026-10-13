@@ -14,7 +14,12 @@
   - Kan noen (som kan API) oppdatere dokumentasjonen i PxTools? Så kan vi vise til dokumentasjonen som et svar til Hans?
 
 # 2026-10-13
-
+- Dokumentasjon av lagret spørring og valg av filformat (også sendt til Petros på e-post 30. september):
+  - Hans har kommentert i denne: https://github.com/PxTools/pxtools-project/issues/79
+  - Vi diskuterte den i UX-møte 30. september (Maren, Bjarte, Vivianne og Åsa), og tenker at vi må dokumentere og informere tydeligere om at valg av filformat for lagrede spørringer støttes i API-et, men ikke i PxWeb (enda). Og også at vi må anbefale API-et for automatiserte uttrekk.
+  - Det står litt her https://www.pxtools.net/Other/changes-in-savedquery-usage/, men ingenting om hvordan en «velger» ulike format. Det står det kun om i denne https://github.com/PxTools/pxtools-project/issues/79.
+  - Kan noen (som kan API) oppdatere dokumentasjonen i PxTools? Så kan vi vise til dokumentasjonen som et svar til Hans?
+  - Petros kollar med Vivianne om hon kan tänkas uppdatera infomrationen på https://www.pxtools.net/Other/changes-in-savedquery-usage/ Se SSB:s <https://www.ssb.no/api/pxwebapiv2#:~:text=Lagra%20sp%C3%B8rring%20vs%20API%2Dsp%C3%B8rring>
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Go through issue in the `No refinement status` column on the board <https://github.com/orgs/PxTools/projects/6>
 
