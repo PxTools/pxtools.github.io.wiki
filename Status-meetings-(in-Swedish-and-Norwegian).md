@@ -14,6 +14,7 @@
 - Unanswered questions from the PX meeting
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Go through issue in the `No refinement status` column on the board <https://github.com/orgs/PxTools/projects/6>
+- Look at answer from Hans: https://github.com/PxTools/pxtools-project/issues/251
 
 
 
