@@ -9,6 +9,13 @@
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - Sätta behörigheter i PxWeb boarden. Alla utvecklare behöver kunna koppla en PR till en issue i boarden för PxWeb. 
 
+# 2026-11-03
+
+- Release PxWeb 1?
+- Status bugg i API:et - Output format
+
+
+
 # 2026-10-27
 
 - Saved queries in the PxWebApi v2 must be configured
