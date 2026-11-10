@@ -12,7 +12,10 @@
 # 2026-11-03
 
 - Release PxWeb 1?
+  - The Goal is to have PxWeb 2026 v1 by the end of november.
 - Status bugg i API:et - Output format
+  - There is a PR <https://github.com/PxTools/PCAxis.Serializers/pull/217> and a Issue <https://github.com/PxTools/PxWebApi/issues/735> for it.
+  - SSB is going to to verify that it works as expected.
 
 
 
