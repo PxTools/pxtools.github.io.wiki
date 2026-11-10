@@ -18,8 +18,9 @@
   - Verifierat med att pnpm nu fungerar på SCB.
   - Micke ger tummen upp för att vi kan köra det på SCB.
   - Per Inge kollar med Daniel om han nändrar till pnpm eller om han vill att vi gör det.
-- Trusted publishing and minver 7 PR:s
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+- Trusted publishing and minver 7 PR:s
+
 
 
 # 2026-11-03
