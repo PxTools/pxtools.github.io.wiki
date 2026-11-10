@@ -8,6 +8,19 @@
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
 - Follow up: Bug in Norwegian and Oracle see <https://github.com/PxTools/PCAxis.Sql/pull/199>
 - Sätta behörigheter i PxWeb boarden. Alla utvecklare behöver kunna koppla en PR till en issue i boarden för PxWeb. 
+- .NET 10
+
+# 2026-11-17
+- Performance and security in PxWeb 2 (Lars DSt) 
+
+# 2026-11-10
+- pnpm <https://github.com/PxTools/PxWeb2/issues/1594>
+  - Verifierat med att pnpm nu fungerar på SCB.
+  - Micke ger tummen upp för att vi kan köra det på SCB.
+  - Per Inge kollar med Daniel om han nändrar till pnpm eller om han vill att vi gör det.
+- Trusted publishing and minver 7 PR:s
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+
 
 # 2026-11-03
 
