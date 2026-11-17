@@ -11,9 +11,13 @@
 - .NET 10
 
 # 2026-11-17
-- Performance and security in PxWeb 2 (Lars DSt) 
-- How do SSB set the assembly version in PxWwbApi <https://data.ssb.no/api/pxwebapi/v2/config>(Petros)
-- Different version of the Oracle dll:s
+- Performance and security in PxWeb 2 (Lars DSt)
+- How do SSB set the assembly version in PxWwbApi <https://data.ssb.no/api/pxwebapi/v2/config> (Petros)
+- Different version of the Oracle dll:s (Petros)
+- PR review from outside person (Johannes)
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+- Demo AI search (Lars)
+
 
 # 2026-11-10
 - pnpm <https://github.com/PxTools/PxWeb2/issues/1594>
