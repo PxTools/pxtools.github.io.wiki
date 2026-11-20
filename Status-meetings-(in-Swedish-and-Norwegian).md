@@ -10,14 +10,24 @@
 - Sätta behörigheter i PxWeb boarden. Alla utvecklare behöver kunna koppla en PR till en issue i boarden för PxWeb. 
 - .NET 10
 
+# 2026-11-24
+
+- (14:30) Plugins for PxWeb (Lars Dst) 
+
 # 2026-11-17
 - Performance and security in PxWeb 2 (Lars DSt)
+  - Both SCB and SSB have experienced down time.
+  - None of us have made a pentest on our installations.   
 - How do SSB set the assembly version in PxWwbApi <https://data.ssb.no/api/pxwebapi/v2/config> (Petros)
+  - They set it manually in there build pipeline 
 - Different version of the Oracle dll:s (Petros)
+  - We can set it to the lates patch version.
 - PR review from outside person (Johannes)
+  - We should change the policy so not everyone can review our PR only mebers of the organization should have that right.
 - New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - Micke mentioned <https://github.com/PxTools/pxtools-project/issues/274> this might be solved or is at least related to <https://github.com/PxTools/PxWeb2/issues/1617>
 - Demo AI search (Lars)
-
+  - Lars made a quick demo av the AI assisted search which looked promesing. They have also made a plugin system for PxWeb and the API which would be interesting to hear more about. Lars will try to set this up.  
 
 # 2026-11-10
 - pnpm <https://github.com/PxTools/PxWeb2/issues/1594>
