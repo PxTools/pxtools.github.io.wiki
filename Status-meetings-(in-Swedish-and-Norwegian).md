@@ -10,9 +10,11 @@
 - Sätta behörigheter i PxWeb boarden. Alla utvecklare behöver kunna koppla en PR till en issue i boarden för PxWeb. 
 - .NET 10
 
-# 2026-11-24
+# 2026-12-01
+- (14:30) Plugins for PxWeb (Lars Dst)
+- Time plan for install tool (Petros SCB)
 
-- (14:30) Plugins for PxWeb (Lars Dst) 
+# 2026-11-24
 
 # 2026-11-17
 - Performance and security in PxWeb 2 (Lars DSt)
