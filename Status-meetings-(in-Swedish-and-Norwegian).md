@@ -16,6 +16,7 @@
 
 # 2026-11-24
 - E-posten fra Lars Pedersen, se mer på dette med språk: https://github.com/PxTools/pxtools-project/issues/130
+- Kan PR https://github.com/PxTools/pxtools.github.io/pull/94 nå godkjennes?
 
 # 2026-11-17
 - Performance and security in PxWeb 2 (Lars DSt)
