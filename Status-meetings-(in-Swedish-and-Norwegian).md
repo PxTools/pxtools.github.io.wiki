@@ -11,12 +11,16 @@
 - .NET 10
 
 # 2026-12-01
-- (14:30) Plugins for PxWeb (Lars Dst)
+- Plugins for PxWeb (Lars Dst)
 - Time plan for install tool (Petros SCB)
 
 # 2026-11-24
 - E-posten fra Lars Pedersen, se mer på dette med språk: https://github.com/PxTools/pxtools-project/issues/130
+  - Maren skapar subissues till <https://github.com/PxTools/pxtools-project/issues/130> en för startsidan och en för "tabellsidan". Startsidan borde kunna göras ganska snart tas upp på ett refinement. On återkopplar även till Lars.
 - Kan PR https://github.com/PxTools/pxtools.github.io/pull/94 nå godkjennes?
+  - Petros kollar PR efter mötet.
+- New/open issues on [PxTools](https://github.com/search?q=org%3APxTools+-repo%3APxTools%2Fpxtools-project&type=issues&s=created&o=desc
+  - Bug i uppdateringen av sökindexet när man enbart uppdaterar en delmängd av tabellerna och en tabell har felaktig metadata så kan den "krasha" och hindra resterande tabeller att uppdateras.
 
 # 2026-11-17
 - Performance and security in PxWeb 2 (Lars DSt)
