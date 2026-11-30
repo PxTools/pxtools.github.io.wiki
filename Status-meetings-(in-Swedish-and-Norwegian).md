@@ -13,6 +13,7 @@
 # 2026-12-01
 - Plugins for PxWeb (Lars Dst)
 - Time plan for install tool (Petros SCB)
+- https://github.com/PxTools/pxtools-project/issues/287 
 
 # 2026-11-24
 - E-posten fra Lars Pedersen, se mer på dette med språk: https://github.com/PxTools/pxtools-project/issues/130
