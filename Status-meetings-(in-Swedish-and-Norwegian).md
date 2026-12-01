@@ -10,11 +10,22 @@
 - Sätta behörigheter i PxWeb boarden. Alla utvecklare behöver kunna koppla en PR till en issue i boarden för PxWeb. 
 - .NET 10
 
+# 2026-12-08
+- Code owners som pekar på users ska vi använda teams istället.
+
 # 2026-12-01
 - Plugins for PxWeb (Lars Dst)
+  - DSt will make the PR:s to the affected repositories and we will have a follow up meeting Petros could book this although in the next year. 
 - Time plan for install tool (Petros SCB)
+  - Beta this year
+  - DSt will figure out where and how provied it and how to maintain it. PxTools could be the place.  
 - https://github.com/PxTools/pxtools-project/issues/287
+  - This is not a big issue in size. The need is an admin endpoint that takes a list of tables that should be removed from the searhindex
 - https://github.com/PxTools/pxtools-project/issues/256 (Petros)
+  - This is not a bug. We can close the issue.
+- När kommer grafer/chart med i PxWeb
+  - Inställning i PxWeb om man vill slå på.
+  - Saknar keyboard navigation, kör på egen risk. Vi har inget satt datum.
 
 # 2026-11-24
 - E-posten fra Lars Pedersen, se mer på dette med språk: https://github.com/PxTools/pxtools-project/issues/130
