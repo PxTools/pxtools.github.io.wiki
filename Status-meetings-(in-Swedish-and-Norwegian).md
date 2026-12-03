@@ -11,7 +11,8 @@
 - .NET 10
 
 # 2026-12-08
-- Code owners som pekar på users ska vi använda teams istället.
+- Shortcodes for language selection (Lars Pedersen)
+- Code owners som pekar på users ska vi använda teams istället. (Sjur)
 
 # 2026-12-01
 - Plugins for PxWeb (Lars Dst)
